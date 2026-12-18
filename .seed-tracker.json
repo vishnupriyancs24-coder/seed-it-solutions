@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:12:13.333Z",
+  "lastSynced": "2026-12-18T09:16:41.230Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -265,6 +265,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:12:13.333Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "slug": "basic-level-0-datatypes-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:16:41.230Z"
     }
   },
   "projects": []
