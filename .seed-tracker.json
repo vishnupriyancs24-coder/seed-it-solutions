@@ -301,21 +301,16 @@
     "Q0.29": {
       "questionId": "Q0.29",
       "title": "Sort Three Integers",
-      "slug": "basic-level-1-datatypes-9",
-      "category": "Math",
-      "difficulty": "Beginner",
       "level": 1,
-      "qbCategory": "CCD",
-      "tags": [
-        ".c",
-        "programming"
-      ],
-      "isCourseProblem": false,
-      "folderPath": "Problems/Level-1/Math/Q0.29-sort-three-integers",
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
       "languages": [
-        "python3"
+        "python3",
+        "python"
       ],
-      "lastSolvedAt": "2026-12-18T09:36:13.386Z"
+      "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
+      "lastSolvedAt": "2026-12-18T14:20:39.284Z"
     },
     "Q0.30": {
       "questionId": "Q0.30",
@@ -416,5 +411,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:20:29.070Z"
+  "lastSynced": "2026-12-18T14:20:39.284Z"
 }
