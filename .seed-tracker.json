@@ -339,21 +339,16 @@
     "Q0.32": {
       "questionId": "Q0.32",
       "title": "Odd or Even Parity Check",
-      "slug": "basic-level-0-conditional-statements-1",
-      "category": "Math",
-      "difficulty": "Beginner",
       "level": 1,
-      "qbCategory": "CCD",
-      "tags": [
-        ".c",
-        "programming"
-      ],
-      "isCourseProblem": false,
-      "folderPath": "Problems/Level-1/Math/Q0.32-odd-or-even-parity-check",
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
       "languages": [
-        "python3"
+        "python3",
+        "python"
       ],
-      "lastSolvedAt": "2026-12-18T09:47:14.083Z"
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T14:20:09.931Z"
     },
     "Q0.33": {
       "questionId": "Q0.33",
@@ -395,5 +390,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:20:03.562Z"
+  "lastSynced": "2026-12-18T14:20:09.931Z"
 }
