@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:55:09.747Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -288,21 +287,16 @@
     "Q0.28": {
       "questionId": "Q0.28",
       "title": "Maximum of Three Numbers using Ternary",
-      "slug": "basic-level-1-datatypes-8",
-      "category": "Math",
-      "difficulty": "Beginner",
       "level": 1,
-      "qbCategory": "CCD",
-      "tags": [
-        ".c",
-        "programming"
-      ],
-      "isCourseProblem": false,
-      "folderPath": "Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary",
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
       "languages": [
-        "python3"
+        "python3",
+        "python"
       ],
-      "lastSolvedAt": "2026-12-18T09:31:47.950Z"
+      "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
+      "lastSolvedAt": "2026-12-18T14:20:03.562Z"
     },
     "Q0.29": {
       "questionId": "Q0.29",
@@ -400,5 +394,6 @@
       "lastSolvedAt": "2026-12-18T09:55:09.747Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-18T14:20:03.562Z"
 }
